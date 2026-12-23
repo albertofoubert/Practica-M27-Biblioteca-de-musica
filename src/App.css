@@ -1,0 +1,80 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #11121a;
+    color: white;
+}
+
+.biblioteca {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 25px;
+}
+
+.encabezado {
+    margin-bottom: 30px;
+    border-bottom: 2px solid #a78bfa;
+    padding-bottom: 15px;
+}
+
+.encabezado h1 {
+    font-size: 32px;
+    color: #c5acff;
+}
+
+.cancion {
+    display: grid;
+    grid-template-columns: 2fr 1fr 2fr 60px;
+    align-items: center;
+    gap: 20px;
+    background-color: #222332;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    transition: background-color 0.3s;
+}
+
+.cancion:hover {
+    background-color: #343449;
+}
+
+.titulo {
+    font-size: 18px;
+    margin: 0;
+    color: white;
+}
+
+.artista {
+    font-size: 14px;
+    color: #d1d1d1;
+}
+
+.album {
+    font-size: 14px;
+    color: #a5a5b5;
+}
+
+.duracion {
+    font-size: 14px;
+    color: #c5acff;
+    text-align: right;
+}
+
+@media (max-width: 600px) {
+    .cancion {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+
+    .cancion p {
+        margin: 0;
+    }
+
+    .duracion {
+        text-align: left;
+    }
+}
